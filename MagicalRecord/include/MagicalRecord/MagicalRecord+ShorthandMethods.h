@@ -1,0 +1,1 @@
+../../Core/MagicalRecord+ShorthandMethods.h

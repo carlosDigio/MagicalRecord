@@ -1,7 +1,7 @@
 Pod::Spec.new do |s|
   s.default_subspec = 'Core'
   s.name     = 'MagicalRecord'
-  s.version  = '2.4.0'
+  s.version  = '2.5.0'
   s.license  = 'MIT'
   s.summary  = 'Super Awesome Easy Fetching for Core Data!'
   s.homepage = 'https://github.com/magicalpanda/MagicalRecord'
@@ -17,7 +17,7 @@ Pod::Spec.new do |s|
     sp.framework    = 'CoreData'
     sp.header_dir   = 'MagicalRecord'
     sp.source_files = 'MagicalRecord/**/*.{h,m}'
-    sp.exclude_files = '**/MagicalRecordShorthandMethodAliases.h'
+    sp.exclude_files = ['**/MagicalRecordShorthandMethodAliases.h', 'MagicalRecord/include/**']
     sp.prefix_header_contents = <<-EOS
     #import <CoreData/CoreData.h>
     #import <MagicalRecord/MagicalRecord.h>

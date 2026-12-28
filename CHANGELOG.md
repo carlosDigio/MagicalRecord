@@ -1,5 +1,9 @@
 # Changelog
 
+## Version 2.5.0 (fork)
+
+* Swift Package Manager support (iOS 15). Library logging stays disabled in Debug builds.
+
 ## Version 2.4.0
 * Adding tvOS support (Cœur, #1362)
 * Adding watchOS support, CocoaPods only (Cœur, #1363)
