@@ -1,5 +1,9 @@
 # Changelog
 
+## Version 2.5.1 (fork)
+
+* Fix two compiler warnings seen by package clients: `MR_LOGGING_DISABLED` undefined and `MagicalRecord+ShorthandMethods.h` missing from the umbrella header.
+
 ## Version 2.5.0 (fork)
 
 * Swift Package Manager support (iOS 15). Library logging stays disabled in Debug builds.

@@ -8,7 +8,7 @@
 
 #import <MagicalRecord/MagicalRecord+Options.h>
 
-#if MR_LOGGING_DISABLED
+#if defined(MR_LOGGING_DISABLED) && MR_LOGGING_DISABLED
 
 #define MRLogError(frmt, ...) ((void)0)
 #define MRLogWarn(frmt, ...) ((void)0)
